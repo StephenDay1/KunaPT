@@ -36,6 +36,20 @@ export const teamMembersEn: Record<string, TeamMemberCopy> = {
       'Outside the clinic, he spends his time with his wife and two young children, often outdoors, at the city park, or strolling around Scheels!',
     ],
   },
+  'andrew-shirk': {
+    role: 'Physical Therapist',
+    title: 'DPT',
+    bookeable: true,
+    credentials: [],
+    languages: '',
+    certifications: [],
+    tagline: `Andrew has a passion for physical therapy and loves to work with others and help them overcome challenges and reach goals.`,
+    bio: [
+      'Andrew grew up in Wisconsin and went on to earn both his undergraduate degree and Doctor of Physical Therapy degree from Carroll University. His passion for physical therapy comes from the opportunity to work with others, help them overcome challenges, and achieve their personal goals. He enjoys building relationships with his patients and helping them return to the activities that are most important to them.',
+      'Andrew enjoys staying active and taking advantage of the outdoors. In his free time, he enjoys hiking, camping, biking, playing soccer, and disc golf. Whether exploring new trails or enjoying a day outside, he appreciates the opportunity to stay active and enjoy the outdoors.',
+      'Outside of the clinic, Andrew enjoys spending time with his daughter and making memories together as a family.'
+    ],
+  },
   'ireland-hatfield': {
     role: 'Office Manager',
     title: '',

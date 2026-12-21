@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
 
-/* Brand scale: logo greens/blues (anchors at 400, 600, 800) → near white / near black */
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Playfair Display", serif;
@@ -10,23 +9,25 @@
   --color-brand-blue-primary: #166b97;
   --color-brand-green-primary: #447546;
 
-  --color-brand-50: #f3f8f6;
-  --color-brand-100: #e2eee9;
-  --color-brand-200: #c9dfd6;
-  --color-brand-300: #a3c9bc;
+  /* Blue scale (hue ≈ 235): 400 = logo light blue, 600 = brand-blue-primary */
+  --color-brand-50: #f0f7fb;
+  --color-brand-100: #dcedf6;
+  --color-brand-200: #bcdcee;
+  --color-brand-300: #7fbfe0;
   --color-brand-400: #1793c8;
-  --color-brand-500: #2a6d94;
-  --color-brand-600: #354d84;
-  --color-brand-700: #3a5a6e;
-  --color-brand-800: #447546;
-  --color-brand-900: #0f1814;
+  --color-brand-500: #1a7fb0;
+  --color-brand-600: #166b97;
+  --color-brand-700: #15587b;
+  --color-brand-800: #144862;
+  --color-brand-900: #0e2a3a;
 
+  /* Green scale: 600 = brand-green-primary */
   --color-secondary-50: #f6faf1;
   --color-secondary-100: #eaf3dc;
   --color-secondary-200: #d4e8b8;
   --color-secondary-300: #b8d986;
   --color-secondary-400: #87bd53;
-  --color-secondary-500: #72a547;
+  --color-secondary-500: #5f9a48;
   --color-secondary-600: #447546;
   --color-secondary-700: #3a633c;
   --color-secondary-800: #2e4f31;

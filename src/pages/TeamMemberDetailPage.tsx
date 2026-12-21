@@ -32,7 +32,7 @@ export default function TeamMemberDetailPage() {
         title={member.name}
         description={metaDescription}
         ogType="profile"
-        image={`${CLINIC_SITE_ORIGIN}${member.imageUrl}`}
+        image={member.imageUrl ? `${CLINIC_SITE_ORIGIN}${member.imageUrl}` : undefined}
       />
       <BreadcrumbJsonLd
         id={member.slug}
@@ -61,7 +61,7 @@ export default function TeamMemberDetailPage() {
         </Link>
 
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-16">
-          <motion.div
+          {member.imageUrl && <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="lg:w-2/5 shrink-0"
@@ -74,7 +74,7 @@ export default function TeamMemberDetailPage() {
                 referrerPolicy="no-referrer"
               />
             </div>
-          </motion.div>
+          </motion.div>}
 
           <div className="lg:flex-1 space-y-8">
             <motion.div

@@ -11,7 +11,7 @@ import i18n from '../i18n';
 type ProfilePageJsonLdProps = {
   slug: string;
   name: string;
-  imageUrl: string;
+  imageUrl?: string;
   role: string;
   credentials: string[];
   certifications: string[];

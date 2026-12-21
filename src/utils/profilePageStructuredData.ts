@@ -4,7 +4,7 @@ export type ProfilePageStructuredDataInput = {
   slug: string;
   /** Display name from site data (may include credentials after a comma). */
   name: string;
-  imageUrl: string;
+  imageUrl?: string;
   role: string;
   /** Short credential-style line for schema `Person.description` (not the page meta tagline). */
   schemaDescription: string;
@@ -52,7 +52,7 @@ export function buildProfilePageStructuredData({
       identifier: slug,
       description: schemaDescription,
       jobTitle: role,
-      image: toAbsoluteUrl(imageUrl),
+      ...(imageUrl && { image: toAbsoluteUrl(imageUrl) }),
       worksFor: {
         '@id': `${CLINIC_SITE_ORIGIN}/#organization`,
       },

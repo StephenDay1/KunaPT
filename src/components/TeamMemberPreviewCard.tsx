@@ -3,6 +3,7 @@ import { ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { TeamMember } from '../data/team';
 import TeamMemberAvatar from './TeamMemberAvatar';
+import TeamMemberPhotoPlaceholder from './TeamMemberPhotoPlaceholder';
 
 interface TeamMemberPreviewCardProps {
   member: TeamMember;
@@ -34,19 +35,24 @@ export default function TeamMemberPreviewCard({
     <div className="rounded-2xl md:rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-xl hover:border-brand-100 transition-all overflow-hidden h-full flex flex-col">
       <Link to={`/team/${member.slug}`} className="h-full flex flex-col">
         <div className="hidden md:block aspect-4/5 overflow-hidden bg-slate-100">
-          <img
-            src={member.imageUrl}
-            alt={`${member.name}, ${role}`}
-            className="w-full h-full object-cover object-center"
-            referrerPolicy="no-referrer"
-            loading="lazy"
-          />
+          {member.imageUrl ? (
+            <img
+              src={member.imageUrl}
+              alt={`${member.name}, ${role}`}
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+              loading="lazy"
+            />
+          ) : (
+            <TeamMemberPhotoPlaceholder member={member} textClassName="text-7xl" />
+          )}
         </div>
         <div className="p-4 md:p-8 flex flex-col flex-1">
           <div className="flex gap-4 items-start">
             <TeamMemberAvatar
               member={member}
               className="md:hidden w-30 h-30 rounded-2xl shrink-0"
+              placeholderTextClassName="text-4xl"
             />
             <div className="flex-1 min-w-0">
               <p className="text-slate-500 font-medium text-xs md:text-sm">{roleLine}</p>

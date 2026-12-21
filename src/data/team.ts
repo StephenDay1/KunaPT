@@ -10,12 +10,14 @@ export interface TeamMemberImageFocus {
 export interface TeamMember {
   slug: string;
   name: string;
-  imageUrl: string;
-  imageFocus: TeamMemberImageFocus;
+  /** Omit when no photo is available yet; UI falls back to an initials placeholder. */
+  imageUrl?: string;
+  /** Square-avatar crop for `imageUrl`; defaults to a centered, unzoomed crop. */
+  imageFocus?: TeamMemberImageFocus;
 }
 
 /**
- * Name and photo are stable; copy for `slug` is under `translation.teamMembers.<slug>` in i18n.
+ * Name and photo are stable (photo optional); copy for `slug` is under `translation.teamMembers.<slug>` in i18n.
  */
 export const teamMembers: TeamMember[] = [
   {
@@ -27,6 +29,16 @@ export const teamMembers: TeamMember[] = [
       centerY: 13,
       zoomWidth: 200,
     },
+  },
+  {
+    slug: 'andrew-shirk',
+    name: 'Andrew Shirk',
+    // imageUrl: '/team/clark-day.webp',
+    // imageFocus: {
+    //   centerX: 48,
+    //   centerY: 13,
+    //   zoomWidth: 200,
+    // },
   },
   {
     slug: 'ireland-hatfield',

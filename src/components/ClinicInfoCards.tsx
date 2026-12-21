@@ -35,7 +35,7 @@ export default function ClinicInfoCards({ className = '', cardClassName = '' }: 
               href={directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-600 hover:text-brand-600 transition-colors"
+              className="text-slate-600 hover:text-brand-400 transition-colors"
             >
               <span>{CLINIC_ADDRESS.line1}</span>
               <br/>
