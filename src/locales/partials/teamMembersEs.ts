@@ -27,6 +27,21 @@ export const teamMembersEs: Record<string, TeamMemberCopy> = {
       'Fuera de la clínica pasa tiempo con su esposa y sus dos hijos pequeños, a menudo al aire libre, en el parque de la ciudad o paseando por Scheels.',
     ],
   },
+  'andrew-shirk': {
+    role: 'Fisioterapeuta',
+    title: 'DPT',
+    bookeable: true,
+    credentials: [],
+    languages: '',
+    certifications: [],
+    tagline:
+      'Andrew es un apasionado de la fisioterapia y le encanta trabajar con las personas para ayudarlas a superar retos y alcanzar sus metas.',
+    bio: [
+      'Andrew creció en Wisconsin y obtuvo tanto su licenciatura como su Doctorado en Fisioterapia en Carroll University. Su pasión por la fisioterapia nace de la oportunidad de trabajar con las personas, ayudarlas a superar sus desafios y lograr sus metas personales. Disfruta construir relaciones con sus pacientes y ayudarles a volver a las actividades que más les importan.',
+      'A Andrew le gusta mantenerse activo y aprovechar la naturaleza. En su tiempo libre disfruta del senderismo, acampar, andar en bicicleta, jugar fútbol y disc golf. Ya sea explorando nuevos senderos o pasando un día al aire libre, valora cada oportunidad de mantenerse activo y disfrutar de la naturaleza.',
+      'Fuera de la clínica, a Andrew le gusta pasar tiempo con su hija y crear recuerdos juntos en familia.',
+    ],
+  },
   'ireland-hatfield': {
     role: 'Administradora de oficina',
     title: '',
